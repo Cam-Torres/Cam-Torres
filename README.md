@@ -1,6 +1,8 @@
 # Hi, I'm Cameron
 
-I build web apps, AI-powered tools and fast C++ programs. I care about testing what I make and measuring whether it works.
+I like building things and then finding out how well they really work. Most of my projects start with a simple question, like "is my bus running late?" or "how fast can I make this?"
+
+These days that means web apps, AI tools and a bit of C++.
 
 ## Projects
 
